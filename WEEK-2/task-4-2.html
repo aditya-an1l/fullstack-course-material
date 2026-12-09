@@ -1,0 +1,122 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: ADITYA.ANIL.PRODUCTIONS@GMAIL.COM
+Description: file for Mini Project 2
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Full Stack Learning Group - User Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Full Stack Learning Group</h1>
+        <h2>Create Your Account</h2>
+        <p>By Aditya Anil. Contact: <a href="mailto:ADITYA.ANIL.PRODUCTIONS@GMAIL.COM">ADITYA.ANIL.PRODUCTIONS@GMAIL.COM</a>
+        </p>
+        <p>Fill in the form below. Fields marked with an asterisk (*) are required.</p>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Personal details</legend>
+
+                <p>
+                    <label for="name">Full name * </label>
+                    <input type="text" id="name" name="name" required aria-required="true"
+                        placeholder="Your full name">
+                </p>
+
+                <p>
+                    <label for="email">Email * </label>
+                    <input type="email" id="email" name="email" required aria-required="true"
+                        placeholder="name@example.com">
+                </p>
+
+                <p>
+                    <label for="dob">Date of birth * </label>
+                    <input type="date" id="dob" name="dob" required aria-required="true">
+                </p>
+
+                <p>
+                    <label for="photo">Profile photo </label>
+                    <input type="file" id="photo" name="photo" accept="image/*">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account details</legend>
+
+                <p>
+                    <label for="password">Password * </label>
+                    <input type="password" id="password" name="password" minlength="6" required aria-required="true">
+                    <small>Use at least 6 characters.</small>
+                </p>
+
+                <p>
+                    <label for="confirm-password">Confirm password * </label>
+                    <input type="password" id="confirm-password" name="confirm-password" minlength="6" required
+                        aria-required="true">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your preferences</legend>
+
+                <p>Gender * </p>
+                <p>
+                    <input type="radio" id="gender-male" name="gender" value="male" required aria-required="true">
+                    <label for="gender-male">Male</label>
+
+                    <input type="radio" id="gender-female" name="gender" value="female">
+                    <label for="gender-female">Female</label>
+
+                    <input type="radio" id="gender-other" name="gender" value="other">
+                    <label for="gender-other">Other</label>
+                </p>
+
+                <p>Skills </p>
+                <p>
+                    <input type="checkbox" id="skill-html" name="skills" value="html">
+                    <label for="skill-html">HTML</label>
+
+                    <input type="checkbox" id="skill-css" name="skills" value="css">
+                    <label for="skill-css">CSS</label>
+
+                    <input type="checkbox" id="skill-js" name="skills" value="javascript">
+                    <label for="skill-js">JavaScript</label>
+
+                    <input type="checkbox" id="skill-python" name="skills" value="python">
+                    <label for="skill-python">Python</label>
+                </p>
+
+                <p>
+                    <label for="country">Country * </label>
+                    <select id="country" name="country" required aria-required="true">
+                        <option value="">Select your country</option>
+                        <option value="india">India</option>
+                        <option value="usa">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="australia">Australia</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <p>
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+            </p>
+
+        </form>
+    </main>
+
+</body>
+
+</html>

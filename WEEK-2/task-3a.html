@@ -1,0 +1,116 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: ADITYA.ANIL.PRODUCTIONS@GMAIL.COM
+Description: file for Task 3 (a)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML5 Semantic Tags</title>
+</head>
+
+<body>
+
+    <h1>HTML5 Semantic Tags</h1>
+    <p>Earlier, pages were built mostly with <code>&lt;div&gt;</code> tags. HTML5 added tags that describe what a part
+        of the page actually is. These are called semantic tags. They help browsers, search engines and screen readers
+        understand the page better.</p>
+
+    <section>
+        <h2>The tags used in this program</h2>
+        <dl>
+            <dt>&lt;header&gt;</dt>
+            <dd>The top part of a page or an article, usually holding the title and navigation.</dd>
+
+            <dt>&lt;nav&gt;</dt>
+            <dd>A block of navigation links.</dd>
+
+            <dt>&lt;main&gt;</dt>
+            <dd>The main content of the page. There should be only one of these.</dd>
+
+            <dt>&lt;article&gt;</dt>
+            <dd>A self-contained piece of content, like a blog post or a news item.</dd>
+
+            <dt>&lt;section&gt;</dt>
+            <dd>A group of related content, usually with a heading.</dd>
+
+            <dt>&lt;aside&gt;</dt>
+            <dd>Side content that supports the main content, such as related links.</dd>
+
+            <dt>&lt;figure&gt; and &lt;figcaption&gt;</dt>
+            <dd>An image or diagram together with its caption.</dd>
+
+            <dt>&lt;footer&gt;</dt>
+            <dd>The bottom part of a page or an article, with copyright or contact details.</dd>
+
+            <dt>&lt;div&gt;</dt>
+            <dd>A general container with no meaning, used only for grouping or styling.</dd>
+
+            <dt>&lt;span&gt;</dt>
+            <dd>A general inline container, used to mark a small part of a line.</dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>A page built with semantic tags</h2>
+        <p>Everything from this heading down to the footer is one example layout. Notice how each part uses the tag
+            that describes its job.</p>
+
+        <header>
+            <h2>Full Stack Learning Group</h2>
+            <nav>
+                <a href="#post">Latest post</a> |
+                <a href="#side">Related links</a> |
+                <a href="task-1a.html">Lists task</a>
+            </nav>
+            <p>Contact: <a href="mailto:ADITYA.ANIL.PRODUCTIONS@GMAIL.COM">ADITYA.ANIL.PRODUCTIONS@GMAIL.COM</a></p>
+        </header>
+
+        <main>
+            <article id="post">
+                <header>
+                    <h3>Learning HTML5 step by step</h3>
+                    <p>Posted by <span>Aditya Anil</span> on Monday</p>
+                </header>
+
+                <section>
+                    <p>Semantic tags do not change how the page looks by themselves. Their value is that they give
+                        meaning to the structure of the document.</p>
+
+                    <figure>
+                        <img src="images/html5.jpg" alt="HTML5 logo" height="120" width="160">
+                        <figcaption>Figure 1: The HTML5 logo.</figcaption>
+                    </figure>
+                </section>
+
+                <footer>
+                    <p>End of this article.</p>
+                </footer>
+            </article>
+
+            <aside id="side">
+                <h3>Related posts</h3>
+                <ul>
+                    <li><a href="task-2a.html">Working with tables</a></li>
+                    <li><a href="task-2c.html">Building a form</a></li>
+                </ul>
+            </aside>
+        </main>
+
+        <div>
+            <p>This paragraph is inside a <code>&lt;div&gt;</code> because it is just a general group with no special
+                meaning.</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 - Full Stack Learning Group</p>
+            <p>Page by Aditya Anil.</p>
+        </footer>
+    </section>
+
+</body>
+
+</html>

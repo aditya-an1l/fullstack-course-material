@@ -1,0 +1,30 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: aditya.anil.productions@gmail.com
+Description: file for Task 2 (d)
+-->
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN" "http://www.w3.org/TR/html4/frameset.dtd">
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>HTML Frames</title>
+</head>
+
+<!--
+    This page is a frameset, so it has no <body> of its own.
+    It divides the browser window into three horizontal parts.
+    Frame 1: an image  - task-2d-frame1.html
+    Frame 2: a paragraph - task-2d-frame2.html
+    Frame 3: hyperlinks - task-2d-frame3.html
+    The noresize attribute stops the user from dragging the borders.
+-->
+
+<frameset rows="33%,33%,34%" noresize>
+    <frame src="task-2d-frame1.html" name="image_frame" title="Image frame" noresize>
+    <frame src="task-2d-frame2.html" name="text_frame" title="Paragraph frame" noresize>
+    <frame src="task-2d-frame3.html" name="link_frame" title="Hyperlink frame" noresize>
+</frameset>
+
+</html>

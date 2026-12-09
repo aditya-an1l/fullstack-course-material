@@ -1,0 +1,117 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: aditya.anil.productions@gmail.com
+Description: file for Task 2 (a)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Tables</title>
+</head>
+
+<body>
+
+    <h1>HTML Tables</h1>
+    <p>A table is used to arrange data in rows and columns. This is handy for marksheets, timetables, price lists and
+        any other data that has a row-and-column structure.</p>
+
+    <section>
+        <h2>1. Tags used to build a table</h2>
+        <ul>
+            <li><code>&lt;table&gt;</code> - starts the table.</li>
+            <li><code>&lt;tr&gt;</code> - creates one row (table row).</li>
+            <li><code>&lt;th&gt;</code> - creates a heading cell. The text is bold and centered by default.</li>
+            <li><code>&lt;td&gt;</code> - creates a normal data cell (table data).</li>
+        </ul>
+        <p>The <code>border</code> attribute of <code>&lt;table&gt;</code> draws lines around the cells. A simple
+            example is shown below.</p>
+
+        <table border="1">
+            <tr>
+                <th>Roll Number</th>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>Ananya</td>
+                <td>88</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Rohan</td>
+                <td>92</td>
+            </tr>
+            <tr>
+                <td>103</td>
+                <td>Meera</td>
+                <td>79</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>2. The colspan attribute</h2>
+        <p><code>colspan</code> makes one cell cover more than one column. Here the title covers all three columns of
+            the table, and the last row uses a cell that covers two columns.</p>
+
+        <table border="1">
+            <tr>
+                <th colspan="3">Student Marksheet</th>
+            </tr>
+            <tr>
+                <th>Roll Number</th>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>Ananya</td>
+                <td>88</td>
+            </tr>
+            <tr>
+                <td colspan="2">Total students</td>
+                <td>1</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>3. The rowspan attribute</h2>
+        <p><code>rowspan</code> makes one cell cover more than one row. Here the name cell covers two rows because
+            the same student has marks in two subjects.</p>
+
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Ananya</td>
+                <td>HTML</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>85</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>4. Points to remember</h2>
+        <ul>
+            <li>A table is a grid of rows, and each row contains cells.</li>
+            <li><code>&lt;th&gt;</code> is for headings, <code>&lt;td&gt;</code> is for data.</li>
+            <li><code>colspan</code> joins cells across, <code>rowspan</code> joins cells down.</li>
+            <li><code>border</code> makes the structure easy to see while learning.</li>
+        </ul>
+    </section>
+
+</body>
+
+</html>

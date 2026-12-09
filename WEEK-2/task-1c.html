@@ -1,0 +1,67 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: aditya.anil.productions@gmail.com
+Description: file for Task 1 (c)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Images and Image Links</title>
+</head>
+
+<body>
+
+    <h1>Images and Image Links</h1>
+    <p>Images are added to a page with the <code>&lt;img&gt;</code> tag. In this program we will display two images
+        with a fixed height and width, and then turn each image into a link that opens a separate profile page.</p>
+
+    <section>
+        <h2>1. The &lt;img&gt; tag</h2>
+        <p>The <code>src</code> attribute gives the path of the image file. The <code>alt</code> attribute describes
+            the image when it cannot be displayed. The <code>height</code> and <code>width</code> attributes set the
+            size of the image on the page, in pixels.</p>
+        <p>Syntax: <code>&lt;img src="path" alt="description" height="200" width="200"&gt;</code></p>
+        <p>Example: </p>
+        <img src="images/me.jpg" alt="My photograph" height="200" width="200">
+        <p>Here the image is shown as a square of 200 × 200 pixels. If we change only one of the two attributes, the
+            browser stretches the image, so it is better to set both.</p>
+    </section>
+
+    <section>
+        <h2>2. Making an image clickable</h2>
+        <p>To open a profile page when an image is clicked, we put the <code>&lt;img&gt;</code> tag inside an
+            <code>&lt;a&gt;</code> tag. The <code>href</code> of the anchor is the profile page we want to open.</p>
+        <p>Example: <code>&lt;a href="task-1c-profile.html"&gt;&lt;img src="images/me.jpg" ... &gt;&lt;/a&gt;</code></p>
+
+        <h3>My profile</h3>
+        <p><a href="task-1c-profile.html" title="Open my profile">
+            <img src="images/me.jpg" alt="Click to open my profile" height="200" width="200">
+        </a></p>
+        <p>Click on the image above to open <a href="task-1c-profile.html">my profile page</a>.</p>
+
+        <h3>My friend's profile</h3>
+        <p><a href="task-1c-friend.html" title="Open my friend's profile">
+            <img src="images/friend.jpg" alt="Click to open my friend's profile" height="200" width="200">
+        </a></p>
+        <p>Click on the image above to open <a href="task-1c-friend.html">my friend's profile page</a>.</p>
+    </section>
+
+    <section>
+        <h2>3. Things to keep in mind</h2>
+        <ul>
+            <li>Keep the image files in an <code>images</code> folder next to this HTML file, so the paths
+                <code>images/me.jpg</code> and <code>images/friend.jpg</code> work.</li>
+            <li>Always write <code>alt</code> text. It helps people using screen readers, and it is shown if the image
+                is missing.</li>
+            <li>Using <code>height</code> and <code>width</code> reserves space on the page before the image loads, so
+                the text does not jump around.</li>
+        </ul>
+        <p>The two profile pages are separate HTML files, which is why each one has its own name and address.</p>
+    </section>
+
+</body>
+
+</html>

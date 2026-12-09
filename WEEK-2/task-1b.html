@@ -1,0 +1,82 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: aditya.anil.productions@gmail.com
+Description: file for Task 1 (b)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Hyperlinks</title>
+</head>
+
+<body id="top">
+
+    <h1>HTML Hyperlinks</h1>
+    <p>Hyperlinks are what make the web a web. A hyperlink lets us jump from one page to another page, or to another
+        place in the same page. In HTML, links are created with the <code>&lt;a&gt;</code> tag. The <code>a</code>
+        stands for anchor.</p>
+
+    <section>
+        <h2>1. The &lt;a&gt; tag and the href attribute</h2>
+        <p>The <code>&lt;a&gt;</code> tag needs the <code>href</code> attribute. <code>href</code> holds the address
+            of the page we want to open. The text written between the opening and closing tag is the clickable text.</p>
+        <p>Syntax: <code>&lt;a href="address"&gt;clickable text&lt;/a&gt;</code></p>
+        <p>Example: </p>
+        <p>Visit <a href="https://www.tesla.com/" title="Tesla website">Tesla</a> to read about electric cars and
+            clean energy.</p>
+        <p>The <code>title</code> attribute is optional. It shows a small tooltip when we rest the mouse on the link.</p>
+    </section>
+
+    <section>
+        <h2>2. The target attribute</h2>
+        <p>By default, a link opens in the same tab. The <code>target</code> attribute tells the browser where the
+            linked page should open. The commonly used values are:</p>
+        <ul>
+            <li><code>_self</code> - opens the page in the same tab. This is the default, so we usually do not write
+                it.</li>
+            <li><code>_blank</code> - opens the page in a new tab or a new window.</li>
+            <li><code>_parent</code> - opens the page in the parent frame, used when frames are involved.</li>
+            <li><code>_top</code> - opens the page in the full browser window, cancelling all frames.</li>
+        </ul>
+        <p>Examples: </p>
+        <ul>
+            <li><a href="https://www.tesla.com/" target="_self">Open Tesla in the same tab</a></li>
+            <li><a href="https://www.tesla.com/" target="_blank">Open Tesla in a new tab</a></li>
+            <li><a href="https://www.tesla.com/" target="_parent">Open Tesla in the parent frame</a></li>
+            <li><a href="https://www.tesla.com/" target="_top">Open Tesla in the full window</a></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. Links inside the same page</h2>
+        <p>If we give an element an <code>id</code>, we can link to it by writing <code>#</code> followed by that id
+            in <code>href</code>. This is useful for a table of contents or a back-to-top link.</p>
+        <p>Example: <a href="#lastsection">Jump to the last section</a></p>
+        <p>And to come back: <a href="#top">Back to the top of this page</a></p>
+    </section>
+
+    <section>
+        <h2>4. A few more uses of href</h2>
+        <p>The <code>href</code> attribute is not limited to web addresses. It can also start an email or a phone
+            call, and even an image can be used as the clickable part of a link.</p>
+        <ul>
+            <li><a href="mailto:aditya.anil.productions@gmail.com">Send me an email</a></li>
+            <li><a href="tel:+910000000000">Call me</a></li>
+            <li><a href="task-1c.html" title="Go to the images task">Open another page from this folder</a></li>
+        </ul>
+    </section>
+
+    <section id="lastsection">
+        <h2>5. Points to remember</h2>
+        <p>The <code>&lt;a&gt;</code> tag needs <code>href</code> to become a link. <code>target="_blank"</code> opens
+            a new tab. A link beginning with <code>#</code> jumps to an id on the same page. An image can be placed
+            inside the <code>&lt;a&gt;</code> tag to make the image clickable.</p>
+        <p><a href="#top">Back to top</a></p>
+    </section>
+
+</body>
+
+</html>

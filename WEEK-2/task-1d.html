@@ -1,0 +1,74 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: aditya.anil.productions@gmail.com
+Description: file for Task 1 (d)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery with Thumbnails</title>
+</head>
+
+<body>
+
+    <h1>Image Gallery with Thumbnails</h1>
+    <p>Large images make a page slow to load. The usual trick is to show a small version of the image, called a
+        thumbnail, and link it to the full-sized image. In this program every thumbnail is about 100 × 100 pixels.
+        Clicking a thumbnail opens the full image.</p>
+
+    <section>
+        <h2>How it is done</h2>
+        <p>We place the thumbnail <code>&lt;img&gt;</code> inside an <code>&lt;a&gt;</code> tag. The
+            <code>href</code> points to the big image, while the <code>height</code> and <code>width</code> of the
+            <code>&lt;img&gt;</code> are set to 100.</p>
+        <p>Example: <code>&lt;a href="images/gallery1-full.jpg"&gt;&lt;img src="images/gallery1.jpg" height="100"
+                width="100" alt="..."&gt;&lt;/a&gt;</code></p>
+    </section>
+
+    <section>
+        <h2>Gallery</h2>
+        <table border="1">
+            <tr>
+                <td><a href="images/gallery1-full.jpg" title="Open the full image">
+                    <img src="images/gallery1.jpg" alt="Thumbnail 1" height="100" width="100">
+                </a></td>
+                <td><a href="images/gallery2-full.jpg" title="Open the full image">
+                    <img src="images/gallery2.jpg" alt="Thumbnail 2" height="100" width="100">
+                </a></td>
+                <td><a href="images/gallery3-full.jpg" title="Open the full image">
+                    <img src="images/gallery3.jpg" alt="Thumbnail 3" height="100" width="100">
+                </a></td>
+            </tr>
+            <tr>
+                <td><a href="images/gallery4-full.jpg" title="Open the full image">
+                    <img src="images/gallery4.jpg" alt="Thumbnail 4" height="100" width="100">
+                </a></td>
+                <td><a href="images/gallery5-full.jpg" title="Open the full image">
+                    <img src="images/gallery5.jpg" alt="Thumbnail 5" height="100" width="100">
+                </a></td>
+                <td><a href="images/gallery6-full.jpg" title="Open the full image">
+                    <img src="images/gallery6.jpg" alt="Thumbnail 6" height="100" width="100">
+                </a></td>
+            </tr>
+        </table>
+        <p>Each thumbnail above is a link. Try clicking one to see the full-sized version of that image.</p>
+    </section>
+
+    <section>
+        <h2>Why use thumbnails?</h2>
+        <ul>
+            <li>The page loads faster because the browser downloads small files first.</li>
+            <li>Many images can be shown on one screen without scrolling too much.</li>
+            <li>The full image is only downloaded when the user actually wants to see it.</li>
+        </ul>
+        <p>Keep the thumbnail files and the full-sized files in the <code>images</code> folder next to this HTML file.
+            The names used here are <code>gallery1.jpg</code> to <code>gallery6.jpg</code> for the thumbnails, and
+            <code>gallery1-full.jpg</code> to <code>gallery6-full.jpg</code> for the full images.</p>
+    </section>
+
+</body>
+
+</html>

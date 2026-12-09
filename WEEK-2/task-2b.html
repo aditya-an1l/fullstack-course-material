@@ -1,0 +1,133 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: aditya.anil.productions@gmail.com
+Description: file for Task 2 (b)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Class Time Table</title>
+</head>
+
+<body>
+
+    <h1>Class Time Table</h1>
+    <p>In this program we prepare the weekly timetable for B. Tech. AIE-A, Semester VI. Along with the basic table
+        tags, we use the <code>&lt;caption&gt;</code> tag for the title of the table, and the attributes
+        <code>border</code>, <code>cellspacing</code>, <code>cellpadding</code>, <code>rowspan</code> and
+        <code>colspan</code>.</p>
+
+    <section>
+        <h2>Class details</h2>
+        <p>Department: CSE | Class: B. Tech. AIE-A, Semester VI | Classroom: A411</p>
+        <p>Class advisors: Mrs. B Vanaja Rani (b_vanajarani@av.amrita.edu) and Dr. Ravi Sankar Puppala
+            (p_ravisankar@av.amrita.edu).</p>
+    </section>
+
+    <section>
+        <h2>Attributes used</h2>
+        <ul>
+            <li><code>&lt;caption&gt;</code> - gives a title to the table. It appears above the table.</li>
+            <li><code>border</code> - draws a border around the cells.</li>
+            <li><code>cellspacing</code> - space between one cell and another cell.</li>
+            <li><code>cellpadding</code> - space between the cell border and the content inside the cell.</li>
+            <li><code>rowspan</code> - makes one cell cover more than one row. It is used here for the short break and
+                lunch break cells, which are the same for all five days.</li>
+            <li><code>colspan</code> - makes one cell cover more than one column. It is used here for Sports on
+                Wednesday, which covers Slot 7 and Slot 8.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Weekly timetable</h2>
+
+        <table border="1" cellspacing="4" cellpadding="6">
+            <caption>Master Time Table - AIE VI Semester A Section</caption>
+            <tr>
+                <th>Time / Day</th>
+                <th>Slot 1<br>08:55 - 09:45</th>
+                <th>Slot 2<br>09:45 - 10:35</th>
+                <th>10:35 - 10:45</th>
+                <th>Slot 3<br>10:45 - 11:35</th>
+                <th>Slot 4<br>11:35 - 12:25</th>
+                <th>12:25 - 01:20</th>
+                <th>Slot 5<br>01:20 - 02:10</th>
+                <th>Slot 6<br>02:10 - 03:00</th>
+                <th>03:00 - 03:10</th>
+                <th>Slot 7<br>03:10 - 04:00</th>
+                <th>Slot 8<br>04:00 - 04:50</th>
+            </tr>
+            <tr>
+                <th>Monday</th>
+                <td>22AIE312 - Big Data Analytics</td>
+                <td>22AIE314 - Computer Security Lab (Lab 3)</td>
+                <td rowspan="5">Short Break</td>
+                <td>22AIE314 - Computer Security Lab (Lab 3) (contd.)</td>
+                <td>22AIE314 - Computer Security Lab (Lab 3) (contd.)</td>
+                <td rowspan="5">Lunch Break</td>
+                <td>Counselling</td>
+                <td>22AIE311 - Software Engineering</td>
+                <td rowspan="5">Short Break</td>
+                <td>22AIE313 - Computer Vision &amp; Image Processing</td>
+                <td>Library</td>
+            </tr>
+            <tr>
+                <th>Tuesday</th>
+                <td>22AIE457 - Full Stack Development</td>
+                <td>22AIE312 - Big Data Analytics Lab (Lab 4)</td>
+                <td>22AIE312 - Big Data Analytics Lab (Lab 4) (contd.)</td>
+                <td>22AIE312 - Big Data Analytics Lab (Lab 4) (contd.)</td>
+                <td>22AIE314 - Computer Security</td>
+                <td>22AIE311 - Software Engineering Lab (Project-Based) (BYOD)</td>
+                <td>22AIE311 - Software Engineering Lab (Project-Based) (BYOD) (contd.)</td>
+                <td>22AIE311 - Software Engineering Lab (Project-Based) (BYOD) (contd.)</td>
+            </tr>
+            <tr>
+                <th>Wednesday</th>
+                <td>22AIE315 - Natural Language Processing</td>
+                <td>22AIE457 - Full Stack Development (PE2) Lab (Lab 3)</td>
+                <td>22AIE457 - Full Stack Development (PE2) Lab (Lab 3) (contd.)</td>
+                <td>22AIE457 - Full Stack Development (PE2) Lab (Lab 3) (contd.)</td>
+                <td>22AIE313 - Computer Vision &amp; Image Processing</td>
+                <td>23LSE311 - Life Skills for Engineers IV Lab (SS)</td>
+                <td colspan="2">Sports</td>
+            </tr>
+            <tr>
+                <th>Thursday</th>
+                <td>22AIE313 - Computer Vision &amp; Image Processing Lab (Lab 4)</td>
+                <td>22AIE313 - Computer Vision &amp; Image Processing Lab (Lab 4) (contd.)</td>
+                <td>22AIE313 - Computer Vision &amp; Image Processing Lab (Lab 4) (contd.)</td>
+                <td>22AIE314 - Computer Security</td>
+                <td>22AIE315 - Natural Language Processing</td>
+                <td>22AIE311 - Software Engineering</td>
+                <td>23LSE311 - Life Skills for Engineers IV Lab (A)</td>
+                <td>Library</td>
+            </tr>
+            <tr>
+                <th>Friday</th>
+                <td>22AIE457 - Full Stack Development</td>
+                <td>23LSE311 - Life Skills for Engineers IV (V)</td>
+                <td>22AIE312 - Big Data Analytics</td>
+                <td>Counselling</td>
+                <td>22AIE313 - Computer Vision &amp; Image Processing (T)</td>
+                <td>22AIE315 - Natural Language Processing Lab (Lab 4)</td>
+                <td>22AIE315 - Natural Language Processing Lab (Lab 4) (contd.)</td>
+                <td>22AIE315 - Natural Language Processing Lab (Lab 4) (contd.)</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Observation</h2>
+        <p>The three break columns use <code>rowspan="5"</code>, so one cell covers all five day rows. Sports on
+            Wednesday uses <code>colspan="2"</code> to cover Slot 7 and Slot 8. The words <code>(contd.)</code> show
+            that a lab continues into the next slot. Try changing the <code>cellspacing</code> and
+            <code>cellpadding</code> values to see how the spacing changes.</p>
+    </section>
+
+</body>
+
+</html>

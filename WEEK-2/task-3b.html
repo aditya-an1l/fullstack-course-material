@@ -1,0 +1,72 @@
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: aditya.anil.productions@gmail.com
+Description: file for Task 3 (b)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Audio and Video in HTML5</title>
+</head>
+
+<body>
+
+    <h1>Audio and Video in HTML5</h1>
+    <p>Before HTML5, playing sound or video needed a plugin. HTML5 gives us the <code>&lt;audio&gt;</code> and
+        <code>&lt;video&gt;</code> tags, so media can be added with plain HTML.</p>
+
+    <section>
+        <h2>1. The &lt;audio&gt; tag</h2>
+        <p>The <code>src</code> attribute points to the sound file. The <code>controls</code> attribute shows the play,
+            pause and volume buttons. Text written between the tags is shown only if the browser cannot play the
+            audio.</p>
+        <p>Syntax: <code>&lt;audio controls src="media/song.mp3"&gt;Your browser does not support audio.&lt;/audio&gt;</code></p>
+
+        <h3>Example audio player</h3>
+        <audio controls src="media/song.mp3">
+            Your browser does not support the audio tag.
+        </audio>
+    </section>
+
+    <section>
+        <h2>2. The &lt;video&gt; tag</h2>
+        <p>The <code>&lt;video&gt;</code> tag works in the same way, but it also uses <code>height</code> and
+            <code>width</code> to set the size of the player. The <code>poster</code> attribute shows an image until
+            the video is played.</p>
+        <p>Syntax: <code>&lt;video controls width="400" poster="images/video-poster.jpg" src="media/clip.mp4"&gt;...</code></p>
+
+        <h3>Example video player</h3>
+        <video controls width="400" height="240" poster="images/video-poster.jpg">
+            <source src="media/clip.mp4" type="video/mp4">
+            <source src="media/clip.webm" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section>
+        <h2>3. Attributes worth knowing</h2>
+        <ul>
+            <li><code>controls</code> - shows the playback buttons. Always include it unless you build your own
+                controls.</li>
+            <li><code>autoplay</code> - starts playing as soon as the page loads. Many browsers block this with sound.</li>
+            <li><code>loop</code> - starts the media again after it finishes.</li>
+            <li><code>muted</code> - starts with the sound off.</li>
+            <li><code>poster</code> - an image shown before a video is played.</li>
+            <li><code>&lt;source&gt;</code> - lets us give more than one file format, so the browser can pick one it
+                supports.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4. Try it yourself</h2>
+        <p>Put <code>song.mp3</code>, <code>clip.mp4</code> and <code>clip.webm</code> in a <code>media</code> folder
+            next to this file, and <code>video-poster.jpg</code> in an <code>images</code> folder. Then remove
+            <code>controls</code> from the players and reload the page to see the difference.</p>
+    </section>
+
+</body>
+
+</html>
