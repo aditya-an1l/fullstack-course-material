@@ -1,0 +1,125 @@
+<!-- 
+https://www.transfernow.net/dl/20261209VBiXoniK
+https://amritacampusamaravati-my.sharepoint.com/:f:/g/personal/bj_lakshminarayana_av_amrita_edu/IgBHWpBg-BCnQ7eIosrenQ-hASOt5n3vWEkgij3ipgXgfNY?e=Kulbmu 
+-->
+
+<!-- 
+Author Name: Aditya Anil (aditya-an1l)
+Author Email: aditya.anil.productions@gmail.com
+Description: file for Task 1 (a)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Lists</title>
+</head>
+
+<body>
+
+    <h1>HTML Lists</h1>
+    <p>HTML list are used to organize information into structured lists.</p>
+    <p>Based on the order of the elements, we can categorise list into the following:</p>
+
+    <section>
+        <h2>1. Ordered List (&lt;ol&gt;)</h2>
+        <p>Used when the order of items is important.</p>
+        <p>Example: </p>
+
+        <ol>
+            <p>How to use VIM editor</p>
+            <li>Open the VIM editor and type: $ vim &lt;file name&gt; </li>
+            <li>Go to insert mode using <code>I</code> (uppercase i)</li>
+            <li>Type your content.</li>
+            <li>Once done, go back to editor mode using <code>Esc</code> key </li>
+            <li>Save and quit the buffer using <code>:wqa</code>. This will save all the active buffers and exits the
+                VIM editor </li>
+        </ol>
+        <p>By default the elements are presented using number bullets</p>
+
+    </section>
+
+
+    <section>
+        <h2>2. Unordered List (&lt;ul&gt;)</h2>
+        <p>Used when the order of items does not matter.</p>
+        <p>Example: List of your favourite songs</p>
+
+        <ul>
+            <li>Pizza by Martin Garix</li>
+            <li>Euphoria by Kendrik Lamar</li>
+            <li>Loose yoursel by Eminem</li>
+            <li>Lions in the wild by Martin Garrix</li>
+        </ul>
+
+        <p>By default, the elements are presented in dot bullet</p>
+    </section>
+
+    <section>
+        <h2>3. Nested List (Unordered inside Unordered)</h2>
+        <p>A nested list is created by placing list inside another list.</p>
+        <p>Example: Unit based Syllabus</p>
+
+        <ul>
+            <li>Unit 1
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </li>
+            <li>Unit 2
+                <ul>
+                    <li>Python</li>
+                    <li>Node.js</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4. Nested List (Ordered List inside an Unordered List)</h2>
+        <p>In this, the parent list is unordered, and the child list is ordered</p>
+
+        <ul>
+            <li>Top 3 Richest Person
+                <ol>
+                    <li>Elon Musk</li>
+                    <li>Jeff Bezos</li>
+                    <li>Larry Page</li>
+                </ol>
+            </li>
+            <li>Programming Languages I know
+                <ol>
+                    <li>Python</li>
+                    <li>C++</li>
+                    <li>Javascript</li>
+                </ol>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5. Description List (&lt;dl&gt;)</h2>
+        <p>To display terminologies and their corresponding descriptions. </p>
+        <p>It uses <code>&lt;dl&gt;</code> (Description
+            List), <code>&lt;dt&gt;</code> (Description Term), and <code>&lt;dd&gt;</code> (Description Details).</p>
+        <p>Example: Full forms of Basic Terms in Web Dev</p>
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language</dd>
+
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets
+            </dd>
+
+            <dt>DOM</dt>
+            <dd>Document Object Model</dd>
+        </dl>
+    </section>
+
+</body>
+
+</html>
